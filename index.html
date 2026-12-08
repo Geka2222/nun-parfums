@@ -12,9 +12,9 @@
 :root{
   --ink:#0B0B0C;
   --ink-2:#111113;
-  --gold:#D8B97C;
-  --gold-dim:rgba(216,185,124,.42);
-  --hair:rgba(216,185,124,.16);
+  --gold:#D9B45C;
+  --gold-dim:rgba(217,180,92,.46);
+  --hair:rgba(217,180,92,.16);
   --bone:#EFE8DA;
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -27,6 +27,14 @@ body{
   overflow-x:hidden;
 }
 .disp{font-family:'Gulzar',serif;color:var(--gold);line-height:1;font-weight:400}
+/* real metal: diagonal gradient with a narrow bright band, engraved bottom edge, depth off the ground */
+.metal{
+  background-image:linear-gradient(100deg,#9C7A2A 0%,#D9B45C 10%,#F5E3A6 40%,#FBF0CC 50%,#F5E3A6 60%,#D9B45C 88%,#9C7A2A 100%);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;
+  text-shadow:0 1.6px 0 rgba(74,54,15,.30);
+  filter:drop-shadow(0 4px 3px rgba(0,0,0,.55));
+}
 .lat{font-family:'Inter',sans-serif;font-weight:400;letter-spacing:.18em;text-transform:uppercase}
 
 /* nav */
@@ -80,7 +88,7 @@ section{padding:clamp(90px,13vw,190px) clamp(20px,6vw,110px)}
 .card .name{font-size:clamp(34px,3.6vw,58px)}
 .card .notes{margin-top:18px;font-size:clamp(17px,1.3vw,21px);line-height:1.95;color:rgba(239,232,218,.66)}
 .card .meta{margin-top:22px;display:flex;gap:14px;align-items:baseline;font-size:11px;color:var(--gold-dim)}
-.card .price{font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.06em;color:rgba(216,185,124,.86)}
+.card .price{font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.06em;color:rgba(217,180,92,.9)}
 
 /* house */
 .house{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(34px,6vw,96px);align-items:start;max-width:1240px;margin:0 auto}
@@ -119,9 +127,9 @@ footer{padding:clamp(60px,8vw,110px) clamp(20px,6vw,110px) 46px;border-top:1px s
 </header>
 
 <div class="hero" id="top">
-  <div class="disp line"><span class="w">عِطرٌ</span> <span class="w">يسبقُك</span></div>
+  <div class="disp line metal"><span class="w">عِطرٌ</span> <span class="w">يسبقُك</span></div>
   <div class="att">نون · دار عطور، القاهرة</div>
-  <div class="nun-corner">ن</div>
+  <div class="nun-corner metal">ن</div>
   <div class="scroll-hint"></div>
 </div>
 
@@ -164,7 +172,7 @@ footer{padding:clamp(60px,8vw,110px) clamp(20px,6vw,110px) 46px;border-top:1px s
       <div class="disp" style="font-size:clamp(32px,4.4vw,70px);margin-bottom:clamp(26px,3.4vw,44px)">بتتخلط في القاهرة</div>
       <p>نون دار عطور مصرية. بنشتغل بالعود والبخور والمسك، وبنخلط في القاهرة بكميات صغيرة. كل دفعة بتتكتب برقمها وتاريخها، ومحدش بياخد أكتر من اللي في الدفعة.</p>
     </div>
-    <div class="big-n">ن</div>
+    <div class="big-n metal">ن</div>
   </div>
 </section>
 
