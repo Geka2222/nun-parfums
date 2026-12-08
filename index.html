@@ -68,6 +68,9 @@
       </ul>
     </nav>
     <div class="tools">
+      <button class="menu-btn" id="menuBtn" aria-label="القائمة">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg> القائمة
+      </button>
       <button class="bag" id="bagBtn" aria-label="الحقيبة">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
         <span>الحقيبة</span><b id="bagCount">0</b>
@@ -336,6 +339,15 @@
     </div>
   </div>
 </footer>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <button class="close" id="menuClose">إغلاق ✕</button>
+  <a href="#collection">العطور</a>
+  <a href="#house">الدار</a>
+  <a href="#materials">المواد</a>
+  <a href="#atelier">الورشة</a>
+  <a href="#journal">دفتر نون</a>
+</div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="assets/js/main.js"></script>

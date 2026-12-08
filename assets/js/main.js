@@ -45,4 +45,10 @@
     note.style.color = ''; note.textContent = 'تم التسجيل. أول رسالة تصلك في بداية الشهر.';
     form.reset();
   });
+  const mm = document.getElementById('mobileMenu');
+  const openM = () => { mm.classList.add('open'); mm.setAttribute('aria-hidden','false'); };
+  const closeM = () => { mm.classList.remove('open'); mm.setAttribute('aria-hidden','true'); };
+  document.getElementById('menuBtn').addEventListener('click', openM);
+  document.getElementById('menuClose').addEventListener('click', closeM);
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', closeM));
 })();
