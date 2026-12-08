@@ -295,8 +295,14 @@ footer ul a:hover{color:var(--bone)}
 @media(min-width:1000px){.mobile-menu{display:none}}
 @media(max-width:899px){
   .hero{min-height:auto;padding-bottom:0}
-  .hero-inner{padding-top:clamp(96px,18vh,150px);padding-bottom:34px}
-  .hero .bottle-wrap{margin-top:10px}
-  .bottle{width:min(58vw,230px)}
+  .hero-inner{padding-top:clamp(84px,13vh,120px);padding-bottom:26px;gap:8px}
+  .hero h1{font-size:clamp(38px,11vw,56px);margin-block:12px 0}
+  .hero .lead{font-size:14.5px;line-height:1.95;margin-block:16px 0}
+  .hero-cta{margin-top:22px;gap:10px}
+  .btn{padding:13px 20px;font-size:12.5px}
+  .hero .bottle-wrap{margin-top:4px}
+  .bottle{width:min(42vw,168px)}
+  .label-ov .ar-name{font-size:14px}
+  .label-ov .lat-name{font-size:7px;margin-top:4px}
   .hero-facts{display:none}
 }
